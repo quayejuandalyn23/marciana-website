@@ -599,6 +599,11 @@ h1, h2, h3 {
     font-size: 1.1rem;
 }
 
+/* on Services, Our work and About the intro text stays in the middle */
+.page-hero .hero-text {
+    margin: 0 auto 2rem;
+}
+
 .hero-buttons {
     display: flex;
     flex-wrap: wrap;
