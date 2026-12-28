@@ -1,0 +1,138 @@
+/* ===== COLOURS (from Tyser's logo) ===== */
+:root {
+    --purple: #7B2CBF;
+    --dark-purple: #3C0D5C;
+    --deep: #1E0630;
+    --light-purple: #B57EDC;
+    --lavender: #F3ECFB;
+    --white: #FFFFFF;
+}
+
+/* ===== BASICS ===== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    color: var(--dark-purple);
+    background-color: var(--white);
+}
+
+h1, h2, h3 {
+    font-family: "Marcellus", serif;
+    font-weight: 400;
+}
+
+/* ===== MENU ===== */
+.site-header {
+    background-color: var(--white);
+    border-bottom: 1px solid var(--lavender);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 1rem 1.5rem;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    color: var(--dark-purple);
+    text-decoration: none;
+    font-family: "Marcellus", serif;
+    font-size: 1.4rem;
+}
+
+.logo img {
+    border-radius: 8px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 1.5rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    color: var(--dark-purple);
+    text-decoration: none;
+}
+
+.nav-links a:hover {
+    color: var(--purple);
+}
+
+/* ===== HERO ===== */
+.hero {
+    background-color: var(--white);
+    color: var(--dark-purple);
+    border-bottom: 6px solid var(--light-purple);
+    text-align: center;
+    padding: 5rem 1.5rem 6rem;
+}
+
+.hero-label {
+    color: var(--purple);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 0.85rem;
+    margin: 0;
+}
+
+.hero h1 {
+    font-size: 2.8rem;
+    margin: 1rem 0 0.5rem;
+}
+
+.divider {
+    color: var(--purple);
+    margin: 0 0 1rem;
+}
+
+.hero-text {
+    max-width: 550px;
+    margin: 0 auto 2rem;
+    line-height: 1.6;
+}
+
+/* ===== BUTTON ===== */
+.btn {
+    display: inline-block;
+    background-color: var(--dark-purple);
+    color: var(--white);
+    text-decoration: none;
+    padding: 0.8rem 2rem;
+    border-radius: 30px;
+}
+
+.btn:hover {
+    background-color: var(--purple);
+    color: var(--white);
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 700px) {
+    .navbar {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+}
