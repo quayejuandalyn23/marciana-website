@@ -290,6 +290,8 @@ const quick = chat.querySelector(".cianna-quick");
 const form = chat.querySelector(".cianna-form");
 const input = chat.querySelector("#cianna-input");
 
+const listenWord = { en: "Listen", fr: "Écouter", es: "Escuchar", nl: "Luisteren" };
+
 // 4. Show a message in the chat
 function addMessage(text, who) {
     const row = document.createElement("div");
@@ -307,6 +309,18 @@ function addMessage(text, who) {
         row.appendChild(face);
     }
     row.appendChild(bubble);
+    // speaker button: Cianna reads her answer out loud (uses js/listen.js)
+    if (who !== "user" && window.marcianaSpeak) {
+        const speak = document.createElement("button");
+        speak.type = "button";
+        speak.className = "cianna-speak";
+        speak.setAttribute("aria-label", listenWord[pageLang] || listenWord.en);
+        speak.innerHTML = '<i class="fa-solid fa-volume-high" aria-hidden="true"></i>';
+        speak.addEventListener("click", function () {
+            window.marcianaSpeak(bubble.textContent);
+        });
+        row.appendChild(speak);
+    }
     messages.appendChild(row);
     messages.scrollTop = messages.scrollHeight;
 }

@@ -1090,6 +1090,57 @@ h1, h2, h3 {
     color: var(--white);
 }
 
+/* ===== LISTEN BUTTON (reads the page out loud) ===== */
+.listen-btn {
+    position: fixed;
+    left: 1.5rem;
+    bottom: 1.5rem;
+    z-index: 50;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.8rem 1.3rem;
+    border: 3px solid var(--white);
+    border-radius: 30px;
+    background-color: var(--purple);
+    color: var(--white);
+    font-family: "Poppins", sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 10px 30px rgba(123, 63, 228, 0.35);
+}
+
+.listen-btn:hover,
+.listen-btn.on {
+    background-color: var(--dark-purple);
+}
+
+/* the sentence that is being read gets a soft highlight */
+.being-read {
+    background-color: #FFF3B0;
+    border-radius: 6px;
+    box-shadow: 0 0 0 6px #FFF3B0;
+}
+
+/* speaker button next to Cianna's answers */
+.cianna-speak {
+    align-self: center;
+    flex-shrink: 0;
+    width: 2rem;
+    height: 2rem;
+    border: none;
+    border-radius: 50%;
+    background-color: var(--lavender);
+    color: var(--purple);
+    cursor: pointer;
+}
+
+.cianna-speak:hover {
+    background-color: var(--light-purple);
+    color: var(--white);
+}
+
 /* ===== MOBILE ===== */
 @media (max-width: 1180px) {
     html {

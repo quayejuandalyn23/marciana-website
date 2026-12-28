@@ -213,6 +213,17 @@ TRANSLATIONS = {
     "Want to be one of our first clients?": ("Envie de faire partie de nos premiers clients ?", "¿Quieres ser uno de nuestros primeros clientes?", "Wil je een van onze eerste klanten worden?"),
     "We're looking for our first few businesses to work with. You'd get a free strategy call and a launch price.": ("Nous cherchons nos premières entreprises partenaires. Vous bénéficierez d'un appel stratégique gratuit et d'un prix de lancement.", "Buscamos las primeras empresas con las que trabajar. Tendrías una llamada de estrategia gratuita y un precio de lanzamiento.", "We zoeken onze eerste bedrijven om mee samen te werken. Je krijgt een gratis strategiegesprek en een introductieprijs."),
 
+    # ---------- our work page (new texts) ----------
+    "Every business is different, so every campaign we build is too. Here's how we'd plan a campaign for three kinds of companies.": (
+        "Chaque entreprise est différente, alors chaque campagne que nous créons l'est aussi. Voici comment nous planifierions une campagne pour trois types d'entreprises.",
+        "Cada negocio es diferente, así que cada campaña que creamos también lo es. Así planificaríamos una campaña para tres tipos de empresas.",
+        "Elk bedrijf is anders, dus elke campagne die we maken ook. Zo zouden we een campagne plannen voor drie soorten bedrijven."),
+    "How we'd do it": ("Comment nous ferions", "Cómo lo haríamos", "Hoe we het zouden aanpakken"),
+    "Three examples of how we plan a campaign.": ("Trois exemples de la façon dont nous planifions une campagne.", "Tres ejemplos de cómo planificamos una campaña.", "Drie voorbeelden van hoe we een campagne plannen."),
+    "Example": ("Exemple", "Ejemplo", "Voorbeeld"),
+    "Want a plan like this for your business?": ("Vous voulez un plan comme celui-ci pour votre entreprise ?", "¿Quieres un plan así para tu negocio?", "Wil je zo'n plan voor jouw bedrijf?"),
+    "Book a free strategy call and we'll show you what we'd do for you.": ("Réservez un appel stratégique gratuit et nous vous montrerons ce que nous ferions pour vous.", "Reserva una llamada de estrategia gratuita y te mostraremos lo que haríamos por ti.", "Plan een gratis strategiegesprek en we laten je zien wat we voor je zouden doen."),
+
     # ---------- about page ----------
     "About us": ("À propos de nous", "Sobre nosotros", "Over ons"),
     "Why Marciana exists": ("Pourquoi Marciana existe", "Por qué existe Marciana", "Waarom Marciana bestaat"),
