@@ -8,7 +8,8 @@
     <title>Marciana | Digital Marketing Agency</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -20,11 +21,11 @@
                 <span>marciana</span>
             </a>
             <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html" class="active">Home</a></li>
                 <li><a href="services.html">Services</a></li>
                 <li><a href="portfolio.html">Our work</a></li>
                 <li><a href="about.html">About</a></li>
-                <li><a href="contact.html">Contact</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
     </header>
@@ -32,12 +33,178 @@
     <main>
         <!-- HERO -->
         <section class="hero">
-            <p class="hero-label">Digital marketing agency</p>
-            <h1>Grow your business with Marciana</h1>
-            <p class="divider">&#10022;</p>
-            <p class="hero-text">We help construction and renovation companies get more clients with smart Facebook and Instagram ads.</p>
-            <a href="contact.html" class="btn">Book a free call</a>
+            <div class="hero-content">
+                <p class="hero-label">Marketing for builders and renovators</p>
+                <h1>You do great work. We make sure people see it.</h1>
+                <p class="hero-text">Marciana runs Facebook and Instagram ads for construction and renovation companies. You keep building, we bring you people who actually want a quote.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn">Let's talk</a>
+                    <a href="services.html" class="btn btn-outline">See what we do</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <img src="https://images.pexels.com/photos/3182804/pexels-photo-3182804.jpeg?auto=compress&cs=tinysrgb&w=900" alt="A team working together around a laptop in a bright office" width="900" height="600">
+            </div>
+        </section>
+
+        <!-- SERVICES -->
+        <section class="services" id="services">
+            <h2>Our services</h2>
+            <p class="section-intro">Pick one thing, or let us take care of all of it.</p>
+
+            <div class="cards">
+                <article class="card">
+                    <i class="fa-solid fa-bullhorn" aria-hidden="true"></i>
+                    <h3>Facebook &amp; Instagram ads</h3>
+                    <p>Ads that reach people nearby who are already thinking about a project.</p>
+                    <a href="services.html" class="btn btn-small">Learn more</a>
+                </article>
+                <article class="card">
+                    <i class="fa-solid fa-hashtag" aria-hidden="true"></i>
+                    <h3>Social media marketing</h3>
+                    <p>Regular posts of your real work, so people trust you before they even call.</p>
+                    <a href="services.html" class="btn btn-small">Learn more</a>
+                </article>
+                <article class="card">
+                    <i class="fa-solid fa-bullseye" aria-hidden="true"></i>
+                    <h3>Lead generation</h3>
+                    <p>We turn clicks into names, numbers and quote requests.</p>
+                    <a href="services.html" class="btn btn-small">Learn more</a>
+                </article>
+                <article class="card">
+                    <i class="fa-solid fa-chart-line" aria-hidden="true"></i>
+                    <h3>Campaign management</h3>
+                    <p>We check your ads every week and fix what isn't working.</p>
+                    <a href="services.html" class="btn btn-small">Learn more</a>
+                </article>
+                <article class="card">
+                    <i class="fa-solid fa-chess-knight" aria-hidden="true"></i>
+                    <h3>Digital marketing strategy</h3>
+                    <p>A simple plan: who to reach, where, and how much to spend.</p>
+                    <a href="services.html" class="btn btn-small">Learn more</a>
+                </article>
+            </div>
+            <a href="services.html" class="btn btn-space">See all services</a>
+        </section>
+
+        <!-- HOW WE WORK -->
+        <section class="steps">
+            <h2>How we work</h2>
+            <p class="section-intro">Nothing complicated. Just four steps.</p>
+            <ol class="step-list">
+                <li>
+                    <span class="step-number">01</span>
+                    <h3>We talk</h3>
+                    <p>We ask about your business, your clients and what has (or hasn't) worked so far.</p>
+                </li>
+                <li>
+                    <span class="step-number">02</span>
+                    <h3>We plan</h3>
+                    <p>You get a clear plan in plain English, with a budget you agree on.</p>
+                </li>
+                <li>
+                    <span class="step-number">03</span>
+                    <h3>We launch</h3>
+                    <p>Your ads go live and start reaching the right people.</p>
+                </li>
+                <li>
+                    <span class="step-number">04</span>
+                    <h3>We improve</h3>
+                    <p>Every week we look at the numbers and make it better.</p>
+                </li>
+            </ol>
+        </section>
+
+        <!-- WHY MARCIANA -->
+        <section class="why">
+            <h2>Why work with us?</h2>
+            <ul class="why-list">
+                <li><i class="fa-solid fa-location-crosshairs" aria-hidden="true"></i> We only target people who could actually hire you</li>
+                <li><i class="fa-solid fa-lightbulb" aria-hidden="true"></i> Ideas made for your business, not copied</li>
+                <li><i class="fa-solid fa-chart-pie" aria-hidden="true"></i> Decisions based on numbers, not guesses</li>
+                <li><i class="fa-solid fa-magnifying-glass-chart" aria-hidden="true"></i> You always see where your money goes</li>
+            </ul>
+        </section>
+
+        <!-- INSIDE MARCIANA -->
+        <section class="inside">
+            <h2>Inside Marciana</h2>
+            <div class="photo-strip">
+                <img src="https://images.pexels.com/photos/3183126/pexels-photo-3183126.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Team planning a marketing strategy on a laptop" width="600" height="400" loading="lazy">
+                <img src="https://images.pexels.com/photos/5802821/pexels-photo-5802821.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Surveyor measuring on a construction site" width="600" height="400" loading="lazy">
+                <img src="https://images.pexels.com/photos/6248972/pexels-photo-6248972.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Coworkers working together around a table in a bright office" width="600" height="400" loading="lazy">
+                <img src="https://images.pexels.com/photos/8961260/pexels-photo-8961260.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Two workers discussing plans on a construction site" width="600" height="400" loading="lazy">
+                <img src="https://images.pexels.com/photos/7097/people-coffee-tea-meeting.jpg?auto=compress&cs=tinysrgb&w=600" alt="Team meeting with coffee and notes" width="600" height="400" loading="lazy">
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="contact" id="contact">
+            <h2>Let's talk</h2>
+            <p class="section-intro">Tell us a bit about your business. We'll get back to you within two working days.</p>
+            <!-- TEMP: the form does not send yet, we connect it later -->
+            <div class="contact-wrap">
+                <img src="https://images.pexels.com/photos/3182772/pexels-photo-3182772.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Smiling team talking together in a bright office" width="800" height="533" loading="lazy">
+            <form class="contact-form" action="#" method="post">
+                <div class="form-row">
+                    <div class="form-field">
+                        <label for="first-name">First name</label>
+                        <input type="text" id="first-name" name="first-name" autocomplete="given-name" required>
+                    </div>
+                    <div class="form-field">
+                        <label for="last-name">Last name</label>
+                        <input type="text" id="last-name" name="last-name" autocomplete="family-name" required>
+                    </div>
+                </div>
+
+                <label for="other-name">Other name <span class="optional">(optional)</span></label>
+                <input type="text" id="other-name" name="other-name" autocomplete="additional-name">
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+
+                <label for="phone">Phone number <span class="optional">(optional)</span></label>
+                <input type="tel" id="phone" name="phone" autocomplete="tel">
+
+                <label for="service">What do you need help with?</label>
+                <select id="service" name="service" required>
+                    <option value="">Choose a service</option>
+                    <option>Facebook &amp; Instagram ads</option>
+                    <option>Social media marketing</option>
+                    <option>Lead generation</option>
+                    <option>Campaign management</option>
+                    <option>Digital marketing strategy</option>
+                    <option>Not sure yet</option>
+                    <option value="other">Other</option>
+                </select>
+
+                <div class="other-service" id="other-service-box" hidden>
+                    <label for="other-service">What service are you looking for?</label>
+                    <input type="text" id="other-service" name="other-service" placeholder="Type what you need">
+                </div>
+
+                <label for="message">Tell us a bit more <span class="optional">(optional)</span></label>
+                <textarea id="message" name="message" rows="4" placeholder="For example: I run a renovation company in London and want more kitchen projects."></textarea>
+
+                <button type="submit" class="btn">Send message</button>
+            </form>
+            </div>
         </section>
     </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <img src="images/logo-m.png" alt="Marciana logo" width="48" height="48">
+        <p class="footer-name">marciana</p>
+        <!-- TEMP: replace # with Tyser's real social media links -->
+        <ul class="socials">
+            <li><a href="https://www.instagram.com/themarciana.co.uk" target="_blank" rel="noopener" aria-label="Marciana on Instagram"><i class="fa-brands fa-instagram"></i></a></li>
+            <li><a href="#" aria-label="Marciana on LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
+            <li><a href="#" aria-label="Marciana on Facebook"><i class="fa-brands fa-facebook-f"></i></a></li>
+        </ul>
+        <p class="copyright">&copy; 2027 Marciana. All rights reserved. Photos from <a href="https://www.pexels.com" target="_blank" rel="noopener">Pexels</a>.</p>
+    </footer>
+    <script src="js/form.js"></script>
+    <script src="js/cianna.js"></script>
 </body>
 </html>
