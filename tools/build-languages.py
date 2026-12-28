@@ -16,7 +16,7 @@ import os
 import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PAGES = ["index.html", "services.html", "portfolio.html", "about.html"]
+PAGES = ["index.html", "services.html", "portfolio.html", "about.html", "reviews.html"]
 LANGS = ["fr", "es", "nl"]
 LANG_NAMES = {"en": "English", "fr": "Français", "es": "Español", "nl": "Nederlands"}
 
@@ -312,6 +312,36 @@ TRANSLATIONS = {
     "Whatever growing looks like for you, that's our goal too.": ("Quoi que grandir veuille dire pour vous, c'est aussi notre objectif.", 'Sea lo que sea crecer para ti, ese también es nuestro objetivo.', 'Wat groeien voor jou ook betekent, dat is ook ons doel.'),
     "Just tell us what you do, and we'll build a plan around your clients and your budget.": ('Dites-nous ce que vous faites, et nous construirons un plan autour de vos clients et de votre budget.', 'Cuéntanos a qué te dedicas y crearemos un plan según tus clientes y tu presupuesto.', 'Vertel ons wat je doet, en we maken een plan rond jouw klanten en je budget.'),
 
+    # ---------- reviews page ----------
+    'Reviews': ('Avis', 'Opiniones', 'Beoordelingen'),
+    'Reviews | Marciana': ('Avis | Marciana', 'Opiniones | Marciana', 'Beoordelingen | Marciana'),
+    'Read what clients say about Marciana and leave your own review of our digital marketing services.': ('Découvrez ce que les clients disent de Marciana et laissez votre propre avis sur nos services de marketing digital.', 'Lee lo que dicen los clientes de Marciana y deja tu propia opinión sobre nuestros servicios de marketing digital.', 'Lees wat klanten over Marciana zeggen en laat je eigen beoordeling achter over onze digitale marketingdiensten.'),
+    'Tell us how we did': ("Dites-nous comment ça s'est passé", 'Cuéntanos qué tal lo hicimos', 'Vertel ons hoe we het deden'),
+    "Worked with us? We'd love to hear how it went. Your words help us get better, and help other businesses find us.": ("Vous avez travaillé avec nous ? Nous aimerions savoir comment ça s'est passé. Vos mots nous aident à nous améliorer, et aident d'autres entreprises à nous trouver.", '¿Has trabajado con nosotros? Nos encantaría saber qué tal fue. Tus palabras nos ayudan a mejorar y ayudan a otros negocios a encontrarnos.', 'Met ons gewerkt? We horen graag hoe het ging. Jouw woorden helpen ons beter te worden, en helpen andere bedrijven ons te vinden.'),
+    'What our clients say': ('Ce que disent nos clients', 'Lo que dicen nuestros clientes', 'Wat onze klanten zeggen'),
+    'No reviews yet. Be one of the first to leave one! 💜': ("Pas encore d'avis. Soyez parmi les premiers à en laisser un ! 💜", 'Todavía no hay opiniones. ¡Sé de los primeros en dejar una! 💜', 'Nog geen beoordelingen. Wees een van de eersten! 💜'),
+    'Leave a review': ('Laisser un avis', 'Deja tu opinión', 'Laat een beoordeling achter'),
+    'It only takes a minute.': ("Ça ne prend qu'une minute.", 'Solo te llevará un minuto.', 'Het duurt maar een minuutje.'),
+    'Your name': ('Votre nom', 'Tu nombre', 'Je naam'),
+    'Business name': ("Nom de l'entreprise", 'Nombre del negocio', 'Bedrijfsnaam'),
+    'Which service did we do for you?': ('Quel service avons-nous réalisé pour vous ?', '¿Qué servicio hicimos para ti?', 'Welke dienst hebben we voor je gedaan?'),
+    'How many stars would you give us?': ("Combien d'étoiles nous donneriez-vous ?", '¿Cuántas estrellas nos darías?', 'Hoeveel sterren geef je ons?'),
+    '1 star': ('1 étoile', '1 estrella', '1 ster'),
+    '2 stars': ('2 étoiles', '2 estrellas', '2 sterren'),
+    '3 stars': ('3 étoiles', '3 estrellas', '3 sterren'),
+    '4 stars': ('4 étoiles', '4 estrellas', '4 sterren'),
+    '5 stars': ('5 étoiles', '5 estrellas', '5 sterren'),
+    'Your review': ('Votre avis', 'Tu opinión', 'Je beoordeling'),
+    'What did you like? What could we do better?': ("Qu'avez-vous aimé ? Que pourrions-nous améliorer ?", '¿Qué te gustó? ¿Qué podríamos mejorar?', 'Wat vond je goed? Wat kunnen we beter doen?'),
+    'How did you hear about us?': ('Comment avez-vous entendu parler de nous ?', '¿Cómo nos conociste?', 'Hoe heb je over ons gehoord?'),
+    'Choose an answer': ('Choisissez une réponse', 'Elige una respuesta', 'Kies een antwoord'),
+    'A friend or family member': ('Un ami ou un membre de la famille', 'Un amigo o un familiar', 'Een vriend of familielid'),
+    'Someone I work with': ('Une personne avec qui je travaille', 'Alguien con quien trabajo', 'Iemand met wie ik werk'),
+    'Where did you hear about us?': ('Où avez-vous entendu parler de nous ?', '¿Dónde nos conociste?', 'Waar heb je over ons gehoord?'),
+    'Tell us where': ('Dites-nous où', 'Cuéntanos dónde', 'Vertel ons waar'),
+    'Yes, you can show my review on the website (only with my first name and business name).': ('Oui, vous pouvez publier mon avis sur le site (seulement avec mon prénom et le nom de mon entreprise).', 'Sí, podéis mostrar mi opinión en la web (solo con mi nombre y el nombre de mi negocio).', 'Ja, jullie mogen mijn beoordeling op de website tonen (alleen met mijn voornaam en bedrijfsnaam).'),
+    'Send review': ('Envoyer mon avis', 'Enviar opinión', 'Beoordeling versturen'),
+
     # ---------- about page ----------
     "About us": ("À propos de nous", "Sobre nosotros", "Over ons"),
     "Why Marciana exists": ("Pourquoi Marciana existe", "Por qué existe Marciana", "Waarom Marciana bestaat"),
@@ -401,9 +431,8 @@ def build():
         for i, lang in enumerate(LANGS):
             html = translate(english, i)
             html = html.replace('<html lang="en">', f'<html lang="{lang}">', 1)
-            html = html.replace(
-                'value="New message from the Marciana website"',
-                f'value="New message from the Marciana website ({LANG_NAMES[lang]})"')
+            for subject in ["New message from the Marciana website", "New review from the Marciana website"]:
+                html = html.replace(f'value="{subject}"', f'value="{subject} ({LANG_NAMES[lang]})"')
             html = fix_paths(html)
             html = add_switcher(html, page, lang)
 

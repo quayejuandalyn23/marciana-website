@@ -1257,6 +1257,102 @@ h1, h2, h3 {
     }
 }
 
+/* ===== REVIEWS PAGE ===== */
+.reviews-list,
+.review-section {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 3rem 1.5rem;
+    text-align: center;
+}
+
+.reviews-list h2,
+.review-section h2 {
+    font-size: 2.4rem;
+    margin: 0 0 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.review-empty {
+    margin-top: 1.5rem;
+    padding: 2rem;
+    border: 2px dashed var(--light-purple);
+    border-radius: 24px;
+    color: var(--dark-purple);
+    font-weight: 600;
+}
+
+.review-empty p {
+    margin: 0;
+}
+
+.review-form {
+    margin: 2rem auto 0;
+    text-align: left;
+}
+
+/* star rating */
+.stars {
+    border: none;
+    margin: 1rem 0 0.5rem;
+    padding: 0;
+}
+
+.stars legend {
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+}
+
+.star-row {
+    display: inline-flex;
+    flex-direction: row-reverse;   /* so hovering a star lights up the ones before it */
+    gap: 0.2rem;
+}
+
+.star-row input {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+}
+
+.star-row label {
+    font-size: 2.2rem;
+    line-height: 1;
+    color: #D9CCEB;
+    cursor: pointer;
+    transition: color 0.15s;
+}
+
+.star-row input:checked ~ label,
+.star-row label:hover,
+.star-row label:hover ~ label {
+    color: #F5B301;
+}
+
+.star-row input:focus-visible + label {
+    outline: 2px solid var(--purple);
+    outline-offset: 2px;
+    border-radius: 4px;
+}
+
+/* tick box */
+.contact-form .check {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.6rem;
+    margin: 1rem 0;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+.contact-form .check input {
+    width: auto;
+    margin: 0.3rem 0 0;
+    accent-color: var(--purple);
+}
+
 /* ===== MOBILE ===== */
 @media (max-width: 1180px) {
     html {

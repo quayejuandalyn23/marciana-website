@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lees wat klanten over Marciana zeggen en laat je eigen beoordeling achter over onze digitale marketingdiensten.">
+    <meta name="author" content="Juandalyn Quaye">
+    <title>Beoordelingen | Marciana</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- MENU -->
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <img src="../images/logo-m.png" alt="Logo van Marciana" width="48" height="48">
+                <span class="notranslate" translate="no">marciana</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Diensten</a></li>
+                <li><a href="portfolio.html">Ons werk</a></li>
+                <li><a href="about.html">Over ons</a></li>
+                <li><a href="reviews.html" class="active">Beoordelingen</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+                <li class="lang-switch" aria-label="Language"><a href="../reviews.html" hreflang="en" lang="en" title="English">EN</a><a href="../fr/reviews.html" hreflang="fr" lang="fr" title="Français">FR</a><a href="../es/reviews.html" hreflang="es" lang="es" title="Español">ES</a><a href="../nl/reviews.html" hreflang="nl" lang="nl" title="Nederlands" class="current" aria-current="true">NL</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- PAGE TOP -->
+        <section class="page-hero">
+            <p class="hero-label">Beoordelingen</p>
+            <h1>Vertel ons hoe we het deden</h1>
+            <p class="hero-text">Met ons gewerkt? We horen graag hoe het ging. Jouw woorden helpen ons beter te worden, en helpen andere bedrijven ons te vinden.</p>
+        </section>
+
+        <!-- WHAT CLIENTS SAY (real reviews go here) -->
+        <section class="reviews-list">
+            <h2>Wat onze klanten zeggen</h2>
+            <div class="review-empty">
+                <p>Nog geen beoordelingen. Wees een van de eersten! 💜</p>
+            </div>
+        </section>
+
+        <!-- REVIEW FORM -->
+        <section class="review-section" id="leave-a-review">
+            <h2>Laat een beoordeling achter</h2>
+            <p class="section-intro">Het duurt maar een minuutje.</p>
+
+            <form class="contact-form review-form" id="review-form" action="https://formspree.io/f/xoewreok" method="POST">
+                <input type="hidden" name="_subject" value="New review from the Marciana website (Nederlands)">
+
+                <div class="form-row">
+                    <div class="form-field">
+                        <label for="review-name">Je naam</label>
+                        <input type="text" id="review-name" name="name" autocomplete="name" required>
+                    </div>
+                    <div class="form-field">
+                        <label for="business">Bedrijfsnaam <span class="optional">(optioneel)</span></label>
+                        <input type="text" id="business" name="business" autocomplete="organization">
+                    </div>
+                </div>
+
+                <label for="review-service">Welke dienst hebben we voor je gedaan?</label>
+                <select id="review-service" name="service" required>
+                    <option value="">Kies een dienst</option>
+                    <option>Facebook- en Instagram-advertenties</option>
+                    <option>Socialemediamarketing</option>
+                    <option>Leadgeneratie</option>
+                    <option>Campagnebeheer</option>
+                    <option>Digitale marketingstrategie</option>
+                    <option>Anders</option>
+                </select>
+
+                <fieldset class="stars">
+                    <legend>Hoeveel sterren geef je ons?</legend>
+                    <div class="star-row">
+                        <input type="radio" id="star5" name="rating" value="5" required>
+                        <label for="star5"><span aria-hidden="true">★</span><span class="sr-only">5 sterren</span></label>
+                        <input type="radio" id="star4" name="rating" value="4">
+                        <label for="star4"><span aria-hidden="true">★</span><span class="sr-only">4 sterren</span></label>
+                        <input type="radio" id="star3" name="rating" value="3">
+                        <label for="star3"><span aria-hidden="true">★</span><span class="sr-only">3 sterren</span></label>
+                        <input type="radio" id="star2" name="rating" value="2">
+                        <label for="star2"><span aria-hidden="true">★</span><span class="sr-only">2 sterren</span></label>
+                        <input type="radio" id="star1" name="rating" value="1">
+                        <label for="star1"><span aria-hidden="true">★</span><span class="sr-only">1 ster</span></label>
+                    </div>
+                </fieldset>
+
+                <label for="review">Je beoordeling</label>
+                <textarea id="review" name="review" rows="5" placeholder="Wat vond je goed? Wat kunnen we beter doen?" required></textarea>
+
+                <label for="heard-about">Hoe heb je over ons gehoord?</label>
+                <select id="heard-about" name="heard-about" required>
+                    <option value="">Kies een antwoord</option>
+                    <option>Instagram</option>
+                    <option>Facebook</option>
+                    <option>TikTok</option>
+                    <option>Google</option>
+                    <option>Een vriend of familielid</option>
+                    <option>Iemand met wie ik werk</option>
+                    <option value="other">Anders</option>
+                </select>
+
+                <div class="other-service" id="heard-other-box" hidden>
+                    <label for="heard-other">Waar heb je over ons gehoord?</label>
+                    <input type="text" id="heard-other" name="heard-other" placeholder="Vertel ons waar">
+                </div>
+
+                <label class="check">
+                    <input type="checkbox" name="show-on-website" value="yes">
+                    <span>Ja, jullie mogen mijn beoordeling op de website tonen (alleen met mijn voornaam en bedrijfsnaam).</span>
+                </label>
+
+                <button type="submit" class="btn">Beoordeling versturen</button>
+                <p class="form-status" id="review-status" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <img src="../images/logo-m.png" alt="Logo van Marciana" width="48" height="48">
+        <p class="footer-name notranslate" translate="no">marciana</p>
+        <!-- TEMP: replace # with Tyser's real social media links -->
+        <ul class="socials">
+            <li><a href="https://www.instagram.com/themarciana.co.uk" target="_blank" rel="noopener" aria-label="Marciana op Instagram"><i class="fa-brands fa-instagram"></i></a></li>
+            <li><a href="#" aria-label="Marciana op LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
+            <li><a href="#" aria-label="Marciana op Facebook"><i class="fa-brands fa-facebook-f"></i></a></li>
+        </ul>
+        <p class="copyright">© 2027 Marciana. Alle rechten voorbehouden.</p>
+    </footer>
+    <script src="../js/form.js"></script>
+    <script src="../js/listen.js"></script>
+    <script src="../js/cianna.js"></script>
+</body>
+</html>

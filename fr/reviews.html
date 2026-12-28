@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Découvrez ce que les clients disent de Marciana et laissez votre propre avis sur nos services de marketing digital.">
+    <meta name="author" content="Juandalyn Quaye">
+    <title>Avis | Marciana</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- MENU -->
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <img src="../images/logo-m.png" alt="Logo de Marciana" width="48" height="48">
+                <span class="notranslate" translate="no">marciana</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html">Nos réalisations</a></li>
+                <li><a href="about.html">À propos</a></li>
+                <li><a href="reviews.html" class="active">Avis</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+                <li class="lang-switch" aria-label="Language"><a href="../reviews.html" hreflang="en" lang="en" title="English">EN</a><a href="../fr/reviews.html" hreflang="fr" lang="fr" title="Français" class="current" aria-current="true">FR</a><a href="../es/reviews.html" hreflang="es" lang="es" title="Español">ES</a><a href="../nl/reviews.html" hreflang="nl" lang="nl" title="Nederlands">NL</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- PAGE TOP -->
+        <section class="page-hero">
+            <p class="hero-label">Avis</p>
+            <h1>Dites-nous comment ça s'est passé</h1>
+            <p class="hero-text">Vous avez travaillé avec nous ? Nous aimerions savoir comment ça s'est passé. Vos mots nous aident à nous améliorer, et aident d'autres entreprises à nous trouver.</p>
+        </section>
+
+        <!-- WHAT CLIENTS SAY (real reviews go here) -->
+        <section class="reviews-list">
+            <h2>Ce que disent nos clients</h2>
+            <div class="review-empty">
+                <p>Pas encore d'avis. Soyez parmi les premiers à en laisser un ! 💜</p>
+            </div>
+        </section>
+
+        <!-- REVIEW FORM -->
+        <section class="review-section" id="leave-a-review">
+            <h2>Laisser un avis</h2>
+            <p class="section-intro">Ça ne prend qu'une minute.</p>
+
+            <form class="contact-form review-form" id="review-form" action="https://formspree.io/f/xoewreok" method="POST">
+                <input type="hidden" name="_subject" value="New review from the Marciana website (Français)">
+
+                <div class="form-row">
+                    <div class="form-field">
+                        <label for="review-name">Votre nom</label>
+                        <input type="text" id="review-name" name="name" autocomplete="name" required>
+                    </div>
+                    <div class="form-field">
+                        <label for="business">Nom de l'entreprise <span class="optional">(facultatif)</span></label>
+                        <input type="text" id="business" name="business" autocomplete="organization">
+                    </div>
+                </div>
+
+                <label for="review-service">Quel service avons-nous réalisé pour vous ?</label>
+                <select id="review-service" name="service" required>
+                    <option value="">Choisissez un service</option>
+                    <option>Publicités Facebook et Instagram</option>
+                    <option>Marketing sur les réseaux sociaux</option>
+                    <option>Génération de prospects</option>
+                    <option>Gestion de campagnes</option>
+                    <option>Stratégie de marketing digital</option>
+                    <option>Autre</option>
+                </select>
+
+                <fieldset class="stars">
+                    <legend>Combien d'étoiles nous donneriez-vous ?</legend>
+                    <div class="star-row">
+                        <input type="radio" id="star5" name="rating" value="5" required>
+                        <label for="star5"><span aria-hidden="true">★</span><span class="sr-only">5 étoiles</span></label>
+                        <input type="radio" id="star4" name="rating" value="4">
+                        <label for="star4"><span aria-hidden="true">★</span><span class="sr-only">4 étoiles</span></label>
+                        <input type="radio" id="star3" name="rating" value="3">
+                        <label for="star3"><span aria-hidden="true">★</span><span class="sr-only">3 étoiles</span></label>
+                        <input type="radio" id="star2" name="rating" value="2">
+                        <label for="star2"><span aria-hidden="true">★</span><span class="sr-only">2 étoiles</span></label>
+                        <input type="radio" id="star1" name="rating" value="1">
+                        <label for="star1"><span aria-hidden="true">★</span><span class="sr-only">1 étoile</span></label>
+                    </div>
+                </fieldset>
+
+                <label for="review">Votre avis</label>
+                <textarea id="review" name="review" rows="5" placeholder="Qu'avez-vous aimé ? Que pourrions-nous améliorer ?" required></textarea>
+
+                <label for="heard-about">Comment avez-vous entendu parler de nous ?</label>
+                <select id="heard-about" name="heard-about" required>
+                    <option value="">Choisissez une réponse</option>
+                    <option>Instagram</option>
+                    <option>Facebook</option>
+                    <option>TikTok</option>
+                    <option>Google</option>
+                    <option>Un ami ou un membre de la famille</option>
+                    <option>Une personne avec qui je travaille</option>
+                    <option value="other">Autre</option>
+                </select>
+
+                <div class="other-service" id="heard-other-box" hidden>
+                    <label for="heard-other">Où avez-vous entendu parler de nous ?</label>
+                    <input type="text" id="heard-other" name="heard-other" placeholder="Dites-nous où">
+                </div>
+
+                <label class="check">
+                    <input type="checkbox" name="show-on-website" value="yes">
+                    <span>Oui, vous pouvez publier mon avis sur le site (seulement avec mon prénom et le nom de mon entreprise).</span>
+                </label>
+
+                <button type="submit" class="btn">Envoyer mon avis</button>
+                <p class="form-status" id="review-status" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <img src="../images/logo-m.png" alt="Logo de Marciana" width="48" height="48">
+        <p class="footer-name notranslate" translate="no">marciana</p>
+        <!-- TEMP: replace # with Tyser's real social media links -->
+        <ul class="socials">
+            <li><a href="https://www.instagram.com/themarciana.co.uk" target="_blank" rel="noopener" aria-label="Marciana sur Instagram"><i class="fa-brands fa-instagram"></i></a></li>
+            <li><a href="#" aria-label="Marciana sur LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
+            <li><a href="#" aria-label="Marciana sur Facebook"><i class="fa-brands fa-facebook-f"></i></a></li>
+        </ul>
+        <p class="copyright">© 2027 Marciana. Tous droits réservés.</p>
+    </footer>
+    <script src="../js/form.js"></script>
+    <script src="../js/listen.js"></script>
+    <script src="../js/cianna.js"></script>
+</body>
+</html>
