@@ -224,6 +224,40 @@ TRANSLATIONS = {
     "Want a plan like this for your business?": ("Vous voulez un plan comme celui-ci pour votre entreprise ?", "¿Quieres un plan así para tu negocio?", "Wil je zo'n plan voor jouw bedrijf?"),
     "Book a free strategy call and we'll show you what we'd do for you.": ("Réservez un appel stratégique gratuit et nous vous montrerons ce que nous ferions pour vous.", "Reserva una llamada de estrategia gratuita y te mostraremos lo que haríamos por ti.", "Plan een gratis strategiegesprek en we laten je zien wat we voor je zouden doen."),
 
+    # ---------- all types of businesses (new texts) ----------
+    "Marciana is a digital marketing agency that helps businesses of all kinds get more clients with Facebook and Instagram ads, social media and lead generation.": (
+        "Marciana est une agence de marketing digital qui aide toutes sortes d'entreprises à trouver plus de clients grâce aux publicités Facebook et Instagram, aux réseaux sociaux et à la génération de prospects.",
+        "Marciana es una agencia de marketing digital que ayuda a todo tipo de negocios a conseguir más clientes con anuncios en Facebook e Instagram, redes sociales y generación de clientes potenciales.",
+        "Marciana is een digitaal marketingbureau dat allerlei bedrijven helpt aan meer klanten met Facebook- en Instagram-advertenties, social media en leadgeneratie."),
+    "Marketing for businesses that want to grow": ("Le marketing pour les entreprises qui veulent grandir", "Marketing para negocios que quieren crecer", "Marketing voor bedrijven die willen groeien"),
+    "Marciana runs Facebook and Instagram ads for all kinds of businesses. You keep doing what you're good at, we bring you people who actually want to buy.": (
+        "Marciana gère les publicités Facebook et Instagram de toutes sortes d'entreprises. Vous continuez à faire ce que vous faites de mieux, nous vous amenons des gens qui veulent vraiment acheter.",
+        "Marciana gestiona anuncios de Facebook e Instagram para todo tipo de negocios. Tú sigues haciendo lo que mejor sabes hacer y nosotros te traemos personas que de verdad quieren comprar.",
+        "Marciana beheert Facebook- en Instagram-advertenties voor allerlei soorten bedrijven. Jij blijft doen waar je goed in bent, wij brengen je mensen die echt willen kopen."),
+    "For example: I run a hair salon in London and want more bookings.": (
+        "Par exemple : j'ai un salon de coiffure à Londres et je veux plus de réservations.",
+        "Por ejemplo: tengo una peluquería en Londres y quiero más reservas.",
+        "Bijvoorbeeld: ik heb een kapsalon in Londen en wil meer boekingen."),
+    "Imagine someone scrolling at night, looking for exactly what you offer. The next thing they see is your business, with a button to get in touch. That is what good ads do: they put your work in front of the right people, at the right moment.": (
+        "Imaginez quelqu'un qui fait défiler son téléphone le soir, à la recherche exactement de ce que vous proposez. Juste après, il voit votre entreprise, avec un bouton pour vous contacter. C'est ça, une bonne publicité : elle montre votre travail aux bonnes personnes, au bon moment.",
+        "Imagina a alguien que, por la noche, desliza el móvil buscando justo lo que tú ofreces. Lo siguiente que ve es tu negocio, con un botón para ponerse en contacto. Eso es lo que hace un buen anuncio: muestra tu trabajo a las personas adecuadas, en el momento adecuado.",
+        "Stel je iemand voor die 's avonds door zijn telefoon scrolt, op zoek naar precies wat jij aanbiedt. Het volgende wat hij ziet, is jouw bedrijf, met een knop om contact op te nemen. Dat doen goede advertenties: ze laten je werk zien aan de juiste mensen, op het juiste moment."),
+    "Example campaigns by Marciana, a digital marketing agency that helps businesses of all kinds get more clients.": (
+        "Exemples de campagnes par Marciana, agence de marketing digital qui aide toutes sortes d'entreprises à trouver plus de clients.",
+        "Ejemplos de campañas de Marciana, agencia de marketing digital que ayuda a todo tipo de negocios a conseguir más clientes.",
+        "Voorbeeldcampagnes van Marciana, een digitaal marketingbureau dat allerlei bedrijven aan meer klanten helpt."),
+    "Beauty salon": ("Salon de beauté", "Salón de belleza", "Schoonheidssalon"),
+    "more bookings from new local clients.": ("plus de réservations de nouveaux clients du quartier.", "más reservas de nuevos clientes de la zona.", "meer boekingen van nieuwe klanten uit de buurt."),
+    'short reels of real results and a "Book now" button.': ("de courts reels de vrais résultats et un bouton « Réserver ».", "reels cortos con resultados reales y un botón «Reserva ahora».", "korte reels van echte resultaten en een knop 'Nu boeken'."),
+    "Local restaurant": ("Restaurant de quartier", "Restaurante local", "Lokaal restaurant"),
+    "more tables filled on quiet weeknights.": ("plus de tables remplies les soirs de semaine calmes.", "más mesas llenas en las noches tranquilas entre semana.", "meer bezette tafels op rustige doordeweekse avonden."),
+    "mouth-watering food videos and a weeknight offer shown to people nearby.": ("des vidéos de plats qui donnent faim et une offre en semaine montrée aux gens à proximité.", "vídeos de platos que abren el apetito y una oferta entre semana para la gente de la zona.", "video's van gerechten waar je trek van krijgt en een doordeweekse aanbieding voor mensen in de buurt."),
+    "Facebook and Instagram.": ("Facebook et Instagram.", "Facebook e Instagram.", "Facebook en Instagram."),
+    "A lot of businesses do brilliant work that nobody online ever sees. We want to change that.": (
+        "Beaucoup d'entreprises font un travail brillant que personne ne voit en ligne. Nous voulons changer ça.",
+        "Muchos negocios hacen un trabajo brillante que nadie ve en internet. Queremos cambiarlo.",
+        "Veel bedrijven leveren prachtig werk dat online niemand ziet. Dat willen we veranderen."),
+
     # ---------- about page ----------
     "About us": ("À propos de nous", "Sobre nosotros", "Over ons"),
     "Why Marciana exists": ("Pourquoi Marciana existe", "Por qué existe Marciana", "Waarom Marciana bestaat"),
