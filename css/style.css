@@ -1050,6 +1050,20 @@ h1, h2, h3 {
     display: none;
 }
 
+.form-status {
+    margin: 1rem 0 0;
+    text-align: center;
+    font-weight: 500;
+}
+
+.form-status.success {
+    color: #1E7B4F;
+}
+
+.form-status.error {
+    color: #B3261E;
+}
+
 /* ===== MOBILE ===== */
 @media (max-width: 950px) {
     html {

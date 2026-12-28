@@ -142,10 +142,10 @@
         <section class="contact" id="contact">
             <h2>Let's talk</h2>
             <p class="section-intro">Tell us a bit about your business. We'll get back to you within two working days.</p>
-            <!-- TEMP: the form does not send yet, we connect it later -->
             <div class="contact-wrap">
                 <img src="https://images.pexels.com/photos/3182772/pexels-photo-3182772.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Smiling team talking together in a bright office" width="800" height="533" loading="lazy">
-            <form class="contact-form" action="#" method="post">
+            <form class="contact-form" id="contact-form" action="https://formspree.io/f/xoewreok" method="POST">
+                <input type="hidden" name="_subject" value="New message from the Marciana website">
                 <div class="form-row">
                     <div class="form-field">
                         <label for="first-name">First name</label>
@@ -187,6 +187,7 @@
                 <textarea id="message" name="message" rows="4" placeholder="For example: I run a renovation company in London and want more kitchen projects."></textarea>
 
                 <button type="submit" class="btn">Send message</button>
+                <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
             </form>
             </div>
         </section>
