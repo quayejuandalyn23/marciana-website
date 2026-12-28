@@ -30,6 +30,23 @@ if (serviceSelect && otherBox && otherInput) {
    ===================================================== */
 
 const contactForm = document.getElementById("contact-form");
+
+// Messages in the language of the page
+const formTexts = {
+    en: { sending: "Sending...", send: "Send message",
+          ok: "Thank you! Your message has been sent. We'll get back to you within two working days. 😊",
+          error: "Sorry, something went wrong and your message was not sent. Please try again in a moment." },
+    fr: { sending: "Envoi en cours...", send: "Envoyer le message",
+          ok: "Merci ! Votre message a bien été envoyé. Nous vous répondrons sous deux jours ouvrables. 😊",
+          error: "Désolés, un problème est survenu et votre message n'a pas été envoyé. Veuillez réessayer dans un instant." },
+    es: { sending: "Enviando...", send: "Enviar mensaje",
+          ok: "¡Gracias! Tu mensaje se ha enviado. Te responderemos en un plazo de dos días laborables. 😊",
+          error: "Lo sentimos, algo ha fallado y tu mensaje no se ha enviado. Inténtalo de nuevo en un momento." },
+    nl: { sending: "Bezig met versturen...", send: "Bericht versturen",
+          ok: "Bedankt! Je bericht is verstuurd. We nemen binnen twee werkdagen contact met je op. 😊",
+          error: "Sorry, er ging iets mis en je bericht is niet verstuurd. Probeer het zo meteen opnieuw." }
+};
+const ft = formTexts[(document.documentElement.lang || "en").slice(0, 2)] || formTexts.en;
 const formStatus = document.getElementById("form-status");
 
 if (contactForm && formStatus) {
@@ -38,7 +55,7 @@ if (contactForm && formStatus) {
 
         const button = contactForm.querySelector("button[type='submit']");
         button.disabled = true;
-        button.textContent = "Sending...";
+        button.textContent = ft.sending;
         formStatus.className = "form-status";
         formStatus.textContent = "";
 
@@ -51,7 +68,7 @@ if (contactForm && formStatus) {
 
             if (response.ok) {
                 formStatus.classList.add("success");
-                formStatus.textContent = "Thank you! Your message has been sent. We'll get back to you within two working days. 😊";
+                formStatus.textContent = ft.ok;
                 contactForm.reset();
                 if (otherBox) {
                     otherBox.hidden = true;
@@ -61,10 +78,10 @@ if (contactForm && formStatus) {
             }
         } catch (error) {
             formStatus.classList.add("error");
-            formStatus.textContent = "Sorry, something went wrong and your message was not sent. Please try again in a moment.";
+            formStatus.textContent = ft.error;
         }
 
         button.disabled = false;
-        button.textContent = "Send message";
+        button.textContent = ft.send;
     });
 }
